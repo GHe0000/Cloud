@@ -11,6 +11,7 @@
  */
 
 $notice-font-size: 0.9em !default;
+$light-gray: $notice-color !default;
 
 @mixin notice($notice-color) {
   margin: 2em 0 !important;
