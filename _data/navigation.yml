@@ -9,11 +9,8 @@ main:
   - title: "随想"
     url: /thoughts/
     
-  - title: "书单"
-    url: /booklist/
-
-  - title: "网站收集"
-    url: /website-collection/
-  
-  - title: "笔记分享"
+  - title: "笔记"
     url: /notes/
+
+  - title: "工具箱"
+    url: /toolbox/
