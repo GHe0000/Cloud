@@ -2,6 +2,8 @@
 permalink: /notes/
 title: "Notes"
 author_profile: true
+toc: true
+toc_sticky: true
 redirect_from: 
   - /md/
   - /markdown.html
